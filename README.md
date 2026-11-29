@@ -1,4 +1,10 @@
-# ocr-archive
+# scan-recognizer
+
+> **In English:** an OCR pipeline for archives of scanned documents. A vision LLM
+> (Qwen3.6-35B-A3B served by llama-server) reads every page twice, and transparent rules flag the
+> doubtful pages. A person reviews the flagged pages in an Open WebUI window. The output is a
+> searchable PDF and a DOCX file. The Python package is named `ocr-archive` and its CLI is `ocr`.
+> The rest of this README is in Russian.
 
 Расшифровка архива сканов моделью Qwen3.6-35B-A3B через llama-server. Каждая страница читается дважды, прозрачные правила ставят флаги. Человек проверяет страницы с флагами в окне OpenWebUI. На выходе — PDF с поиском и DOCX.
 
